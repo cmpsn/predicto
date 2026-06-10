@@ -1,0 +1,40 @@
+# Static site output in docs/ should stay tracked for GitHub Pages.
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor and IDE settings
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Local Codex workspace metadata
+.codex/
+.agents/
+
+# Temporary build artifacts
+*.tmp
+*.temp
+*.log
+
+# Pandoc / LaTeX auxiliary files
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.lof
+*.log
+*.lot
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+
+# Repo files
+src/content/drafts
+build.log

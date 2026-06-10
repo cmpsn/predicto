@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="$if(lang)$$lang$$else$en$endif$">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    $if(description-meta)$
+    <meta name="description" content="$description-meta$">
+    $endif$
+    <title>$if(title)$$title$ | $endif$$site_title$</title>
+    $for(css)$
+    <link rel="stylesheet" href="$css$">
+    $endfor$
+</head>
+<body>
+    <header>
+        <a href="$home_path$">$site_title$</a>
+        <nav aria-label="Main navigation">
+            <a href="$blog_path$">Blog</a>
+            <a href="$tags_path$">Tags</a>
+            <a href="$about_path$">About</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            $if(title)$
+            <h1>$title$</h1>
+            $endif$
+            $if(tag_label)$
+            <p>Posts tagged $tag_label$.</p>
+            $endif$
+        </section>
+
+        <section id="tag-posts">
+            <h2>Posts</h2>
+            $if(tag_posts_index)$
+            $tag_posts_index$
+            $else$
+            <p>No posts for this tag.</p>
+            $endif$
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; $year$ $site_title$</p>
+        <p><a href="$privacy_policy_path$">Politica de confidențialitate</a></p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="$if(lang)$$lang$$else$en$endif$">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    $if(description-meta)$
+    <meta name="description" content="$description-meta$">
+    $endif$
+    <title>$if(title)$$title$ | $endif$$site_title$</title>
+    $for(css)$
+    <link rel="stylesheet" href="$css$">
+    $endfor$
+</head>
+
+<body>
+    <header>
+        <a href="$home_path$">$site_title$</a>
+        <nav aria-label="Main navigation">
+            <a href="$blog_path$">Blog</a>
+            <a href="$tags_path$">Tags</a>
+            <a href="$about_path$">About</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home-intro">
+            <div class="home-intro-copy">
+                $if(title)$
+                <h1>$title$</h1>
+                $endif$
+                $if(subtitle)$
+                <p>$subtitle$</p>
+                $endif$
+                $body$
+            </div>
+            $if(hero_image_default_path)$
+            <div class="home-intro-media">
+                <picture>
+                    $if(hero_image_small_path)$
+                    <source media="(max-width: 320px)" srcset="$hero_image_small_path$">
+                    $endif$
+                    $if(hero_image_normal_path)$
+                    <source media="(min-width: 321px) and (max-width: 719px)" srcset="$hero_image_normal_path$">
+                    $endif$
+                    $if(hero_image_small_path)$
+                    <source media="(min-width: 720px) and (max-width: 1023px)" srcset="$hero_image_small_path$">
+                    $endif$
+                    $if(hero_image_normal_path)$
+                    <source media="(min-width: 1024px)" srcset="$hero_image_normal_path$">
+                    $endif$
+                    <img src="$hero_image_default_path$" alt="Robot astronaut standing on an asteroid and typing at a laptop." decoding="async" fetchpriority="low">
+                </picture>
+            </div>
+            $endif$
+        </section>
+
+        <section id="posts">
+            <h2>Latest Posts</h2>
+            $if(search_enabled)$
+            <section class="search-panel" aria-labelledby="search-heading">
+                <h3 id="search-heading">Search Posts</h3>
+                <form class="search-form" role="search" novalidate>
+                    <label for="post-search-input">Search titles, descriptions, and tags</label>
+                    <div class="search-form-row">
+                        <input
+                            id="post-search-input"
+                            name="q"
+                            type="search"
+                            minlength="3"
+                            autocomplete="off"
+                            placeholder="Enter at least 3 characters"
+                            data-search-input
+                        >
+                        <button type="button" data-search-clear>Clear</button>
+                    </div>
+                    <p class="search-feedback" data-search-feedback aria-live="polite"></p>
+                </form>
+                <div
+                    class="search-results"
+                    data-search-results
+                    data-search-index-path="$search_index_path$"
+                    hidden
+                ></div>
+            </section>
+            $endif$
+            <div data-default-posts>
+            $if(posts_index)$
+            $posts_index$
+            $else$
+            <p>No posts yet.</p>
+            $endif$
+            </div>
+        </section>
+
+        $if(previous_page_path)$
+        <nav aria-label="Pagination">
+            <p>Page $current_page$ of $total_pages$</p>
+            <a href="$previous_page_path$">&laquo; Previous</a>
+            $if(next_page_path)$
+            <a href="$next_page_path$">Next &raquo;</a>
+            $endif$
+        </nav>
+        $else$
+        $if(next_page_path)$
+        <nav aria-label="Pagination">
+            <p>Page $current_page$ of $total_pages$</p>
+            <a href="$next_page_path$">Next &raquo;</a>
+        </nav>
+        $endif$
+        $endif$
+
+    </main>
+
+    <footer>
+        <p>&copy; $year$ $site_title$</p>
+        <p><a href="$privacy_policy_path$">Politica de confidențialitate</a></p>
+    </footer>
+    $if(search_enabled)$
+    <script src="$search_script_path$" defer></script>
+    $endif$
+</body>
+
+</html>
