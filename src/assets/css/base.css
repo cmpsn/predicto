@@ -570,6 +570,17 @@ body>footer {
   color: var(--muted);
 }
 
+.mail {
+  display: inline-flex;
+  gap: 0;
+  unicode-bidi: isolate;
+  user-select: all;
+}
+
+.mail span {
+  order: var(--o);
+}
+
 @media (max-width: 719px) {
   body {
     padding: 1rem;
