@@ -5,9 +5,9 @@ description: Informații despre modul în care acest blog tratează datele perso
 
 Acest blog personal este găzduit prin GitHub Pages.
 
-## Ce nu fac pe acest site
+## Ce nu se face pe acest site
 
-Nu folosesc:
+Nu se folosesc:
 
 - cookie-uri pentru analiză sau publicitate
 - scripturi de tracking
@@ -38,4 +38,12 @@ Articolele de pe blog pot conține linkuri către site-uri externe. Nu controlez
 
 Pentru întrebări legate de confidențialitate, mă poți contacta la:
 
-`your-email@example.com`
+<p class="mail" aria-label="Email address">
+  <span style="--o:5">gmail</span>
+  <span style="--o:2">.</span>
+  <span style="--o:1">blog</span>
+  <span style="--o:6">.</span>
+  <span style="--o:7">com</span>
+  <span style="--o:3">predicto</span>
+  <span style="--o:4">&#64;</span>
+</p>

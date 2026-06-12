@@ -1,6 +1,6 @@
 ---
-title: About
-description: About this blog and its author.
+title: Despre site
+description: Despre blog și autor.
 ---
 
 This is the about page.

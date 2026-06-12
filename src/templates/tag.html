@@ -16,8 +16,8 @@
         <a href="$home_path$">$site_title$</a>
         <nav aria-label="Main navigation">
             <a href="$blog_path$">Blog</a>
-            <a href="$tags_path$">Tags</a>
-            <a href="$about_path$">About</a>
+            <a href="$tags_path$">Teme</a>
+            <a href="$about_path$">Despre</a>
         </nav>
     </header>
 
@@ -27,16 +27,16 @@
             <h1>$title$</h1>
             $endif$
             $if(tag_label)$
-            <p>Posts tagged $tag_label$.</p>
+            <p>Articole etichetate <em>$tag_label$</em>.</p>
             $endif$
         </section>
 
         <section id="tag-posts">
-            <h2>Posts</h2>
+            <h2>Lista de articole</h2>
             $if(tag_posts_index)$
             $tag_posts_index$
             $else$
-            <p>No posts for this tag.</p>
+            <p>Nu există articole cu această etichetă.</p>
             $endif$
         </section>
     </main>

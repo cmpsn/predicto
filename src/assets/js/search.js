@@ -117,7 +117,7 @@
                 loadingPromise = fetch(searchIndexPath, { cache: "force-cache" })
                     .then((response) => {
                         if (!response.ok) {
-                            throw new Error(`Search index request failed with status ${response.status}`);
+                            throw new Error(`Solicitarea de căutare a eșuat cu statusul ${response.status}`);
                         }
 
                         return response.json();
@@ -160,12 +160,12 @@
 
             if (normalizedQuery.length < MIN_QUERY_LENGTH) {
                 results.innerHTML = "";
-                setFeedback(`Enter at least ${MIN_QUERY_LENGTH} characters to search.`, "error");
+                setFeedback(`Introduceți cel puțin ${MIN_QUERY_LENGTH} caractere pentru căutare.`, "error");
                 setSearchMode(false);
                 return;
             }
 
-            setFeedback("Searching...", "pending");
+            setFeedback("Se caută...", "pending");
 
             try {
                 const posts = await loadPosts();
@@ -176,24 +176,24 @@
                 setSearchMode(true);
 
                 if (matches.length === 0) {
-                    results.innerHTML = "<p>No posts matched your search.</p>";
-                    setFeedback("0 results", "success");
+                    results.innerHTML = "<p>Nu s-a găsit niciun articol pentru această căutare.</p>";
+                    setFeedback("0 rezultate", "success");
                     animateContainer(results);
                     return;
                 }
 
                 results.innerHTML = [
-                    `<p class="search-results-summary">Result${matches.length === 1 ? "" : "s"} for "${escapeHtml(input.value.trim())}":</p>`,
+                    `<p class="search-results-summary">Rezultat${matches.length === 1 ? "" : "e"} pentru "${escapeHtml(input.value.trim())}":</p>`,
                     matches.map((post) => {
                         const resolvedUrl = new URL(post.url, siteRootUrl).href;
                         return renderPostCard(post, resolvedUrl);
                     }).join(""),
                 ].join("");
-                setFeedback(`${matches.length} result${matches.length === 1 ? "" : "s"} found.`, "success");
+                setFeedback(`${matches.length} rezultat${matches.length === 1 ? "" : "e"} găsite.`, "success");
                 animateContainer(results);
             } catch (error) {
                 results.innerHTML = "";
-                setFeedback("Search is temporarily unavailable.", "error");
+                setFeedback("Căutarea este temporar indisponibilă", "error");
                 setSearchMode(false);
                 console.error(error);
             }
@@ -214,7 +214,7 @@
 
             if (normalizedQuery.length < MIN_QUERY_LENGTH) {
                 results.innerHTML = "";
-                setFeedback(`Enter at least ${MIN_QUERY_LENGTH} characters to search.`, "error");
+                setFeedback(`Introduceți cel puțin ${MIN_QUERY_LENGTH} caractere pentru căutare.`, "error");
                 setSearchMode(false);
                 return;
             }

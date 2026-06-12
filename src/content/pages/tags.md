@@ -1,6 +1,6 @@
 ---
-title: Tags
-description: Browse all tags used across the blog.
+title: Etichete
+description: Lista etichetelor folosite pe tot cuprinsul blogului.
 ---
 
-All tags used in the blog are listed below.
+Toate etichetele folosite pentru clasificarea articolelor sunt listate mai jos.

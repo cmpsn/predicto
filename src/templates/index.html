@@ -18,8 +18,8 @@
         <a href="$home_path$">$site_title$</a>
         <nav aria-label="Main navigation">
             <a href="$blog_path$">Blog</a>
-            <a href="$tags_path$">Tags</a>
-            <a href="$about_path$">About</a>
+            <a href="$tags_path$">Teme</a>
+            <a href="$about_path$">Despre</a>
         </nav>
     </header>
 
@@ -49,19 +49,19 @@
                     $if(hero_image_normal_path)$
                     <source media="(min-width: 1024px)" srcset="$hero_image_normal_path$">
                     $endif$
-                    <img src="$hero_image_default_path$" alt="Robot astronaut standing on an asteroid and typing at a laptop." decoding="async" fetchpriority="low">
+                    <img src="$hero_image_default_path$" alt="Un robot astronaut ce șade pe un asteroid și scrie la un laptop." decoding="async" fetchpriority="low">
                 </picture>
             </div>
             $endif$
         </section>
 
         <section id="posts">
-            <h2>Latest Posts</h2>
+            <h2>Articole</h2>
             $if(search_enabled)$
             <section class="search-panel" aria-labelledby="search-heading">
-                <h3 id="search-heading">Search Posts</h3>
+                <h3 id="search-heading">Căutare articole</h3>
                 <form class="search-form" role="search" novalidate>
-                    <label for="post-search-input">Search titles, descriptions, and tags</label>
+                    <label for="post-search-input">Căutare în titluri, descrieri și etichete</label>
                     <div class="search-form-row">
                         <input
                             id="post-search-input"
@@ -69,7 +69,7 @@
                             type="search"
                             minlength="3"
                             autocomplete="off"
-                            placeholder="Enter at least 3 characters"
+                            placeholder="Introduceți minim 3 caractere"
                             data-search-input
                         >
                         <button type="button" data-search-clear>Clear</button>
@@ -88,24 +88,24 @@
             $if(posts_index)$
             $posts_index$
             $else$
-            <p>No posts yet.</p>
+            <p>Nu există încă articole publicate.</p>
             $endif$
             </div>
         </section>
 
         $if(previous_page_path)$
         <nav aria-label="Pagination">
-            <p>Page $current_page$ of $total_pages$</p>
-            <a href="$previous_page_path$">&laquo; Previous</a>
+            <p>Pagina $current_page$ din $total_pages$</p>
+            <a href="$previous_page_path$">&laquo; Precedenta</a>
             $if(next_page_path)$
-            <a href="$next_page_path$">Next &raquo;</a>
+            <a href="$next_page_path$">Următoarea &raquo;</a>
             $endif$
         </nav>
         $else$
         $if(next_page_path)$
         <nav aria-label="Pagination">
-            <p>Page $current_page$ of $total_pages$</p>
-            <a href="$next_page_path$">Next &raquo;</a>
+            <p>Pagina $current_page$ din $total_pages$</p>
+            <a href="$next_page_path$">Următoarea &raquo;</a>
         </nav>
         $endif$
         $endif$

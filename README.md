@@ -1,6 +1,6 @@
 # Predicto Blog
 
-A small static blog built with Pandoc and published with GitHub Pages.
+A small static blog built with Pandoc and published with GitHub Pages. The website is vibecoded.
 
 The project keeps source files in `src/` and writes the generated site to `docs/`.
 

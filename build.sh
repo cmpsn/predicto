@@ -390,8 +390,8 @@ render_tag_page() {
     local output_file="$2"
     local tag_label="$3"
     local tag_posts_index="$4"
-    local tag_title="Tag: $tag_label"
-    local tag_description="Posts tagged $tag_label."
+    local tag_title="Eticheta: $tag_label"
+    local tag_description="Articole cu eticheta $tag_label."
     local page_css_args=()
 
     mapfile -t page_css_args < <(css_args_for "../../assets/")
