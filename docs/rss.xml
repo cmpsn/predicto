@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+    <channel>
+        <title>Predicto</title>
+        <link>https://cmpsn.github.io/predicto/</link>
+        <description>Simple writing on the web.</description>
+        <language>ro</language>
+        <lastBuildDate>Fri, 12 Jun 2026 10:51:04 +0000</lastBuildDate>
+        <atom:link href="https://cmpsn.github.io/predicto/rss.xml" rel="self" type="application/rss+xml" xmlns:atom="http://www.w3.org/2005/Atom"/>
+    </channel>
+</rss>

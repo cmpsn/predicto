@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cmpsn.github.io/predicto/sitemap.xml

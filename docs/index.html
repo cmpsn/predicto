@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ro">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Note și articole.">
+        <title>Bun venit! | Predicto</title>
+        <link rel="stylesheet" href="assets/css/base.css">
+    </head>
+
+<body>
+    <header>
+        <a href="index.html">Predicto</a>
+        <nav aria-label="Main navigation">
+            <a href="blog/">Blog</a>
+            <a href="tags/">Teme</a>
+            <a href="about/">Despre</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home-intro">
+            <div class="home-intro-copy">
+                                <h1>Bun venit!</h1>
+                                                <p>Pe blog vei găsi o
+                                                colecție de articole și
+                                                lucruri mărunte.</p>
+            </div>
+                        <div class="home-intro-media">
+                <picture>
+                                        <source media="(max-width: 320px)" srcset="assets/images/little-blogger-small.webp">
+                                                            <source media="(min-width: 321px) and (max-width: 719px)" srcset="assets/images/little-blogger-normal.webp">
+                                                            <source media="(min-width: 720px) and (max-width: 1023px)" srcset="assets/images/little-blogger-small.webp">
+                                                            <source media="(min-width: 1024px)" srcset="assets/images/little-blogger-normal.webp">
+                                        <img src="assets/images/little-blogger-normal.webp" alt="Un robot astronaut ce șade pe un asteroid și scrie la un laptop." decoding="async" fetchpriority="low">
+                </picture>
+            </div>
+                    </section>
+
+        <section id="posts">
+            <h2>Articole</h2>
+                        <section class="search-panel" aria-labelledby="search-heading">
+                <h3 id="search-heading">Căutare articole</h3>
+                <form class="search-form" role="search" novalidate>
+                    <label for="post-search-input">Căutare în titluri, descrieri și etichete</label>
+                    <div class="search-form-row">
+                        <input
+                            id="post-search-input"
+                            name="q"
+                            type="search"
+                            minlength="3"
+                            autocomplete="off"
+                            placeholder="Introduceți minim 3 caractere"
+                            data-search-input
+                        >
+                        <button type="button" data-search-clear>Clear</button>
+                    </div>
+                    <p class="search-feedback" data-search-feedback aria-live="polite"></p>
+                </form>
+                <div
+                    class="search-results"
+                    data-search-results
+                    data-search-index-path="assets/search-index.json"
+                    hidden
+                ></div>
+            </section>
+                        <div data-default-posts>
+                        <p>Nu există încă articole publicate.</p>
+                        </div>
+        </section>
+
+                        
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Predicto</p>
+        <p><a href="privacy-policy/">Politica de confidențialitate</a></p>
+    </footer>
+        <script src="assets/js/search.js" defer></script>
+    </body>
+
+</html>
